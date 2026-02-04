@@ -1,0 +1,10 @@
+@model TodoListApp.Models.TodoItem
+
+<h2>Edit Task</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+    <input asp-for="Title" />
+    <input type="checkbox" asp-for="IsCompleted" /> Completed
+    <button type="submit">Save</button>
+</form>

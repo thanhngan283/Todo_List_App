@@ -1,0 +1,15 @@
+@model List<TodoListApp.Models.TodoItem>
+
+<h1>To-Do List</h1>
+<a href="/Todo/Create">+ Add Task</a>
+
+<ul>
+@foreach (var item in Model)
+{
+    <li>
+        @item.Title - @(item.IsCompleted ? "Done" : "Pending")
+        <a href="/Todo/Edit/@item.Id">Edit</a>
+        <a href="/Todo/Delete/@item.Id">Delete</a>
+    </li>
+}
+</ul>
